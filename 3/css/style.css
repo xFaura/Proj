@@ -1,0 +1,683 @@
+/* Reset and base styles  */
+* {
+	padding: 0px;
+	margin: 0px;
+	border: none;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/* Links */
+
+a, a:link, a:visited  {
+    text-decoration: none;
+}
+
+a:hover  {
+    text-decoration: none;
+}
+
+/* Common */
+
+aside, nav, footer, header, section, main {
+	display: block;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    font-size: inherit;
+	font-weight: inherit;
+}
+
+ul, ul li {
+	list-style: none;
+}
+
+img {
+	vertical-align: top;
+}
+
+img, svg {
+	max-width: 100%;
+	height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Form */
+
+input, textarea, button, select {
+	font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    background-color: transparent;
+}
+
+input::-ms-clear {
+	display: none;
+}
+
+button, input[type="submit"] {
+    display: inline-block;
+    box-shadow: none;
+    background-color: transparent;
+    background: none;
+    cursor: pointer;
+}
+
+input:focus, input:active,
+button:focus, button:active {
+    outline: none;
+}
+
+button::-moz-focus-inner {
+	padding: 0;
+	border: 0;
+}
+
+label {
+	cursor: pointer;
+}
+
+legend {
+	display: block;
+}
+
+/* open-sans-regular - cyrillic_latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/open-sans-v40-cyrillic_latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+  /* open-sans-500 - cyrillic_latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/open-sans-v40-cyrillic_latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+
+  /* oswald-regular - cyrillic_latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/oswald-v53-cyrillic_latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+  /* oswald-500 - cyrillic_latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/oswald-v53-cyrillic_latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+  /* oswald-700 - cyrillic_latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/oswald-v53-cyrillic_latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+
+:root {
+    --accent-color: #F7654A;
+    --white-color: #fff;
+    --grey-color: #F7F7F7
+}
+
+.header {
+    min-height: 740px;
+    background-image: url("../img/Rectangle.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.container {
+    max-width: 1110px;
+    margin: 0 auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-top: 20px;
+    display: flex;
+}
+
+.logo {
+    height: 60px;
+    width: 60px;
+}
+
+.burger {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 50px;
+    width: 50px;
+    background-color: var(--accent-color);
+}
+
+.line {
+    display: block;
+    margin-bottom: 3px;
+    height: 3px;
+    width: 20px;
+    background-color: var(--white-color);
+}
+
+.line:last-child {
+    margin-bottom: 0;
+}
+
+.title {
+    font-family: "Oswald";
+    color: var(--white-color);
+    font-size: 64px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 95px;
+    max-width: 734px;
+    margin: 0 auto;
+    text-transform: uppercase;
+    padding-top: 112px;
+    text-align: center;
+}
+
+.subtitle {
+    font-family: "Oswald";
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--white-color);
+    line-height: 27px;
+    max-width: 734px;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 18px;
+    text-transform: uppercase;
+}
+
+.info {
+    min-height: 1080px;
+    position: relative;
+}
+
+.list {
+    background-color: var(--grey-color);
+    position: absolute;
+    top: -150px;
+    left: 50%;
+    width: 100%;
+    max-width: 1110px;
+    min-height: 300px;
+    transform: translateX(-50%);
+    padding: 57px 130px; 
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.item {
+    text-align: center;
+}
+
+.item:last-child {
+    gap: 0;
+}
+
+.year-num {
+    color: var(--accent-color);
+    font-family: "Oswald";
+    font-size: 72px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.year {
+    color: black;
+    font-family: "Oswald";
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.where {
+    color: #999;
+    font-family: "Oswald" sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    text-transform: lowercase;
+}
+
+.project-title {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 36px;
+    text-align: center;
+    padding-top: 249px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+}
+
+.project-card {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.card {
+    margin-right: 30px;
+    max-width: 350px;
+}
+
+.card:last-child {
+    margin-right: 0;
+}
+
+.card-img {
+    width: 350px;
+    height: 380px;
+    margin-bottom: 45px;
+}
+
+.project-line {
+    display: block;
+    background-color: var(--accent-color);
+    width: 55px;
+    height: 6px;
+    margin-bottom: 15px;
+}
+
+.project-name {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 24px;
+    color: black;
+    margin-bottom: 13px;
+}
+
+.project-text {
+    font-family: "Open Sans";
+    font-weight: 500;
+    font-size: 16px;
+    color: #999;
+}
+
+.request {
+    max-width: 100%;
+    height: 181px;
+    background-color: var(--accent-color);
+}
+
+.req-container {
+    max-width: 1110px;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.req-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.req-txt {
+    max-width: 600px;
+    text-align: center;
+}
+
+.req-txt-first-line {
+    font-family: "Oswald";
+    font-weight: 700;
+    font-size: 48px;
+    letter-spacing: 0.02em;
+    color: var(--white-color);
+    text-transform: uppercase;
+}
+.req-txt-second-line {
+    font-family: "Oswald";
+    font-weight: 700; 
+    font-size: 24px;
+    letter-spacing: 0.02em;
+    color: var(--white-color);
+    text-transform: uppercase;
+}
+
+.req-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 171px;
+    height: 49px;
+    background-color: var(--white-color);
+}
+
+.req-icon {
+    width: 18px;
+    height: 21px;
+    margin-right: 15px;
+}
+
+.req-btn-txt {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    color: black;
+    text-transform: uppercase;
+}
+
+.services {
+    padding-top: 150px;
+}
+
+.service-title {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 36px;
+    color: black;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 66px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 30px;
+    justify-content: center;
+}
+
+.grid-item {
+    text-align: center;;
+    padding: 59px 86px;
+    background-color: var(--grey-color);
+    width: 350px;
+}
+
+.grid-img {
+    margin: 0 auto 30px;
+}
+
+.service-desc {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 21px;
+    letter-spacing: 0.02em;
+    color: black;
+    text-transform: uppercase;
+}
+
+.portfolio {
+    max-width: 1920px;
+    padding-top: 123px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.portfolio-grid-item {
+
+}
+
+.portfolio-grid-img {
+
+}
+
+.quetions {
+    padding-top: 150px;
+    margin-bottom: 150px;
+}
+
+.quetion {
+
+}
+
+.quetion-title {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 36px;
+    color: black;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.quetion-item {
+    max-width: 730px;
+    margin-bottom: 34px;
+}
+
+.quetion-item:last-child {
+    margin-bottom: 0;
+}
+
+.quetion-subtitle {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 24px;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    padding-left: 8px;
+}
+
+.quetion-txt {
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 16px;
+    color: #999;
+    padding-top: 23px;
+}
+
+.partner {
+    max-width: 1920px;
+    min-height: 364px;
+    background-color: #404149;
+    margin-bottom: 148px;
+}
+
+.partner-title {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 36px;
+    color: var(--white-color);
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 95px;
+    margin-bottom: 48px;
+}
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 64px;
+}
+
+.partner-grid-item {
+
+}
+
+.partner-img {
+
+}
+
+.review {
+    max-width: 1920px;
+    margin-bottom: 150px;
+}
+
+.review-send {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 36px;
+    text-transform: uppercase;
+    color: black;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.rewiew-flex {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.review-card {
+    max-width: 350px;
+    margin-right: 30px;
+}
+
+.review-card:last-child {
+    margin-right: 0;
+}
+
+.review-txt {
+    background-color: var(--grey-color);
+    padding: 30px 35px;
+}
+
+.apostrof {
+    margin-bottom: 20px;
+}
+
+.review-text {
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 14px;
+    color: #999;
+    line-height: 21px;
+}
+
+.review-name {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 21px;
+    color: black;
+    letter-spacing: 0.03em;
+    padding-top: 33px;
+}
+
+.review-object {
+    color: var(--accent-color);
+}
+
+.connect {
+    padding-top: 95px;
+    margin-bottom: 150px;
+}
+.connect-title {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 36px;
+    color: black;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 55px;
+}
+.connect-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.connect-card-item {
+    max-width: 255px;
+    text-align: center;
+}   
+
+.connect-img {
+    margin-bottom: 15px;
+}
+
+.connect-img:last-child {
+    margin-bottom: 30px;
+}
+
+.connect-subtitle {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 24px;
+    color: #999;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+.connect-txt {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 24px;
+    color: black;
+    text-transform: uppercase;
+}
+.connect-txt-href {
+    display: block;
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 24px;
+    color: black;
+    text-transform: uppercase;
+}
+
+.connect-txt-emal {
+    font-family: "Oswald";
+    font-weight: 500;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+.connect-txt-email-href {
+    color: var(--accent-color);
+}
+
+.footer {
+    max-width: 1920px;
+    min-height: 82px;
+    background-color: #404149;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 16px;
+    color: white;
+    padding: 30px 0;
+}
+
+.left-footer {
+
+}
+
+.right-footer {
+
+}
+
+
+
+
+
+
+
+
+
