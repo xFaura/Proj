@@ -1,0 +1,248 @@
+@font-face {
+    font-family: "Paint Peel Cyr";
+    src: url("assets/Paint-Peel-Cyr.ttf");
+}
+
+@font-face {
+    font-family: "Dali Salvador Cyr";
+    src: url("assets/Dali Salvador Cyr.ttf");
+}
+
+#background{
+    background-image: url("assets/Background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#header{
+    font-family: "Paint Peel Cyr";
+    font-size: 36px;
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.25);
+    margin-right: -8px;
+    margin-left: -8px;  
+    height: 40px;
+}
+
+#fixed_block{
+    background-color: rgba(255, 255, 255, 0.4);
+    height: 128px;
+    margin: 32px -8px 32px;    
+    padding: 5px 5px 30px 5px;
+    backdrop-filter: blur(8px);
+}
+
+.letter {
+    transition: font 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.letter:hover {
+    filter: blur(2px) drop-shadow(0px 0px 16px yellow);
+    color: rgb(255, 247, 0);
+}
+
+.gallery {
+    display: flex;
+    align-items: center;
+}
+
+#auth{
+    font-family: "Paint Peel Cyr";
+    font-size: 24px;
+    text-decoration: none;
+    margin-left: 90%;
+    margin-top: 12px;
+    color: rgba(255, 0, 0, 0.832);
+}
+
+#auth a:hover{
+    filter: blur(1px) drop-shadow(0px 0px 16px yellow);
+    color: rgb(255, 251, 120);
+}
+
+#auth a{
+    text-decoration: none;
+    color: rgba(255, 0, 0, 0.832);
+}
+
+#main_menu a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    text-decoration: none;
+    font-style: italic;
+    font-weight: bold;
+    margin-left: 48px;
+    color: rgb(255, 255, 255);
+}
+
+#footer{
+    height: 188px;
+    margin-right: -8px;
+    margin-left: -8px;    
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+#footer b{
+    font-family: 'Dali Salvador Cyr';
+    font-size: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    width: auto;
+}
+
+#footer p{
+    font-family: 'Dali Salvador Cyr';
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    width: auto;
+}
+
+#footer a, #footer li{
+    font-family: 'Dali Salvador Cyr';
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    width: auto;
+}
+
+#footer_refs{
+    margin-top: -207px;
+    text-align: end;
+}
+
+#footer_refs ul{
+    list-style: none
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.modal {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity .4s, visibility .4s;
+}
+
+.modal__box {
+    display: block;
+    position: relative;
+    max-width: 500px;
+    padding: 45px;
+    margin: 30px 15px;
+    background-color: rgb(223, 184, 184);
+    border: 2px solid rgba(214, 29, 29, 0.71);
+    filter: blur(0.5px) drop-shadow(0px 0px 16px rgba(214, 29, 29, 0.71));
+    transform: scale(0);
+    transition: transform .8s;
+}
+
+.modal__close-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border: none;
+    background-color: transparent;
+    padding: 5px;
+    cursor: pointer;
+}
+
+#open-modal-btn {
+    position: absolute;
+    border-radius: 8px;
+    border: 2px solid red;
+    top:  4%;
+    left: 80%;
+    transform: translate(-50%,-50%);
+    filter: blur(0.5px) drop-shadow(0px 0px 8px red);
+    color: red;
+}
+
+.modal__close-btn svg path {
+    transition: fill .4s;
+}
+
+.modal__close-btn:hover svg path {
+    fill: red;
+}
+
+.modal__close-btn:active svg path {
+    fill: rgb(0, 225, 255);
+}
+
+.modal.open {
+    visibility: visible;
+    opacity: 1;
+}
+
+.modal.open .modal__box {
+    transform: scale(1);
+}
+
+#modal_header {
+    color: rgb(120, 17, 17);
+    font-size: 48px;
+}
+
+#modal_txt {
+    color: rgb(136, 57, 57);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.timer__items {
+    display: flex;
+    font-size: 24px;
+    color: rgb(255, 0, 0);
+    filter: blur(0.5px) drop-shadow(0px 0px 8px red);
+    margin-left: 924px;
+    margin-top: -42px;
+}   
+.timer__item {
+    position: relative;
+    min-width: 24px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+.timer__item::before {
+    content: attr(data-title);
+    display: block;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    font-size: 14px;
+}
+.timer__item:not(:last-child)::after {
+    content: ':';
+    position: absolute;
+    right: -15px;
+}
+
+#chat {
+    width: 400px;
+    height: 300px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    overflow-y: scroll;
+    background-color: white;
+    color: red;
+  }
+  #message {
+    width: 300px;
+  }

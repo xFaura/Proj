@@ -1,0 +1,55 @@
+#readable_post{
+    background-color: rgba(255, 255, 255, 0.4);
+    height: 128px;
+    margin: 128px -8px 32px;    
+    padding: 5px 5px 30px 5px;
+    backdrop-filter: blur(8px);
+}
+
+#text{
+    position: absolute;
+    display: block;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+}
+
+#readable_post h2{
+    position: absolute;
+    display: block;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    margin: -208px 624px;
+}
+
+#popular_post{
+    background-color: rgba(255, 255, 255, 0.4);
+    height: 128px;
+    margin: 128px -8px 32px;    
+    padding: 5px 5px 30px 5px;
+    backdrop-filter: blur(8px);
+}
+
+#popular_post h2{
+    position: absolute;
+    display: block;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    margin: -208px 624px;
+}
+
+#last_post{
+    background-color: rgba(255, 255, 255, 0.4);
+    height: 128px;
+    margin: 128px -8px 32px;    
+    padding: 5px 5px 30px 5px;
+    backdrop-filter: blur(8px);
+}
+
+#last_post h2{
+    position: absolute;
+    display: block;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    margin: -208px 624px;
+}
